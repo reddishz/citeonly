@@ -2,7 +2,7 @@
 
 OpenAI 把训练、搜索、用户触发访问和广告检查分成不同名称。禁止训练时，只处理 `GPTBot`。
 
-## GPTBot {#gptbot}
+## GPTBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -26,7 +26,7 @@ OpenAI 还说明：如果站点同时允许 GPTBot 和 OAI-SearchBot，一次抓
 
 - https://developers.openai.com/api/docs/bots
 
-## OAI-SearchBot {#oai-searchbot}
+## OAI-SearchBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -48,7 +48,7 @@ OAI-SearchBot 用于让网站出现在 ChatGPT 的搜索结果中。OpenAI 说�
 
 - https://developers.openai.com/api/docs/bots
 
-## ChatGPT-User {#chatgpt-user}
+## ChatGPT-User
 
 | 字段 | 值 |
 | --- | --- |
@@ -70,7 +70,7 @@ OAI-SearchBot 用于让网站出现在 ChatGPT 的搜索结果中。OpenAI 说�
 
 - https://developers.openai.com/api/docs/bots
 
-## OAI-AdsBot {#oai-adsbot}
+## OAI-AdsBot
 
 | 字段 | 值 |
 | --- | --- |

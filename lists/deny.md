@@ -11,4 +11,4 @@
 - [Meta-ExternalAgent](../catalog/meta.md#meta-externalagent)：Meta 写明用于训练基础模型
 - [CCBot](../catalog/others.md#ccbot)：公开数据集，内容可能被用于训练
 - [Applebot-Extended](../catalog/apple.md#applebot-extended)：控制 Apple 基础模型训练
-- [__usage_ai-training](../catalog/signals.md#usage-ai-training)：跨厂商的训练偏好声明
+- [__usage_ai-training](../catalog/signals.md#__usage_ai-training)：跨厂商的训练偏好声明

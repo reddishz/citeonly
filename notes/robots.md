@@ -2,6 +2,8 @@
 
 `robots/deny.txt` 和 `robots/maybe.txt` 是追加用的片段。把它们接到站点现有的 `robots.txt` 后面。
 
+追加之前，先看现有文件里有没有给同一个名称写过 `Allow: /`。按 RFC 9309，同名的多组规则会合并；如果 `Allow` 和 `Disallow` 指向同样具体的路径，爬虫应采用 `Allow`。这时只追加 `Disallow: /`，原来的允许仍然有效。要禁止这个名称，需要改掉或删掉那条已有的 `Allow`。
+
 ## 不要给放行名称单独建组
 
 按 robots.txt 的匹配规则，爬虫只遵守点名自己的那一组，不再继承 `User-agent: *`。如果为了“明确放行”而给 `Googlebot` 或 `OAI-SearchBot` 写一组 `Allow: /`，原来写在 `*` 组里的后台路径限制会对这些爬虫失效。

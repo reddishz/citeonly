@@ -2,7 +2,7 @@
 
 Amazon 把可能用于训练的抓取，与搜索、用户触发访问分成三个名称。
 
-## Amazonbot {#amazonbot}
+## Amazonbot
 
 | 字段 | 值 |
 | --- | --- |
@@ -28,7 +28,7 @@ Amazon 还说明，这些爬虫可能使用最长 30 天前的 robots.txt 缓存
 
 - https://developer.amazon.com/docs/amazonbot/amazonbot
 
-## Amzn-SearchBot {#amzn-searchbot}
+## Amzn-SearchBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -50,7 +50,7 @@ Amazon 还说明，这些爬虫可能使用最长 30 天前的 robots.txt 缓存
 
 - https://developer.amazon.com/docs/amazonbot/amazonbot
 
-## Amzn-User {#amzn-user}
+## Amzn-User
 
 | 字段 | 值 |
 | --- | --- |

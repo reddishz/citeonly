@@ -2,7 +2,7 @@
 
 Google 用同一套抓取体系服务搜索和其他产品。训练以及 Gemini 应用等非搜索场景中的引用，由 `Google-Extended` 控制。搜索中的生成式功能另有 Search Console 设置。
 
-## Googlebot {#googlebot}
+## Googlebot
 
 | 字段 | 值 |
 | --- | --- |
@@ -26,7 +26,7 @@ Googlebot-Image、Googlebot-Video、Googlebot-News 是同一搜索体系下的�
 
 - https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
 
-## Google-Extended {#google-extended}
+## Google-Extended
 
 | 字段 | 值 |
 | --- | --- |
@@ -53,7 +53,7 @@ Google 写明，这一标记不影响站点是否被收入 Google 搜索，也�
 - https://developers.google.com/crawling/docs/google-extended
 - https://developers.google.com/search/docs/fundamentals/gen-ai-controls
 
-## GoogleOther {#googleother}
+## GoogleOther
 
 | 字段 | 值 |
 | --- | --- |
@@ -76,7 +76,7 @@ Google 说明，针对 GoogleOther 的抓取偏好不影响某个具体产品。
 - https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
 - https://developers.google.com/crawling/docs/google-extended
 
-## GoogleOther-Image {#googleother-image}
+## GoogleOther-Image
 
 | 字段 | 值 |
 | --- | --- |
@@ -98,7 +98,7 @@ GoogleOther-Image 是 GoogleOther 面向公开图片地址的版本。针对它�
 
 - https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
 
-## GoogleOther-Video {#googleother-video}
+## GoogleOther-Video
 
 | 字段 | 值 |
 | --- | --- |
@@ -120,7 +120,7 @@ GoogleOther-Video 是 GoogleOther 面向公开视频地址的版本。针对它�
 
 - https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
 
-## Google-CloudVertexBot {#google-cloudvertexbot}
+## Google-CloudVertexBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -142,7 +142,7 @@ Google 说明，针对 Google-CloudVertexBot 的规则影响站长为构建 Vert
 
 - https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
 
-## Google-Agent {#google-agent}
+## Google-Agent
 
 | 字段 | 值 |
 | --- | --- |
@@ -164,7 +164,7 @@ Google-Agent 由托管在 Google 基础设施上的代理使用，在用户要�
 
 - https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers
 
-## Google-GeminiNotebook {#google-gemininotebook}
+## Google-GeminiNotebook
 
 | 字段 | 值 |
 | --- | --- |
@@ -186,7 +186,7 @@ Google-Agent 由托管在 Google 基础设施上的代理使用，在用户要�
 
 - https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers
 
-## Google-NotebookLM {#google-notebooklm}
+## Google-NotebookLM
 
 | 字段 | 值 |
 | --- | --- |

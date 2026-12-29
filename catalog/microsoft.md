@@ -2,7 +2,7 @@
 
 Bing 没有单独的训练爬虫名称。Bingbot 负责搜索抓取。训练偏好通过 `__usage_ai-training` 或页面设置表达，说明见 [signals.md](signals.md)。
 
-## Bingbot {#bingbot}
+## Bingbot
 
 | 字段 | 值 |
 | --- | --- |

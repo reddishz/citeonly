@@ -2,7 +2,7 @@
 
 Anthropic 当前文档列出三个名称：训练、用户访问、搜索。旧名称见本节后半。
 
-## ClaudeBot {#claudebot}
+## ClaudeBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -26,7 +26,7 @@ Anthropic 说明，ClaudeBot 收集可能用于训练其生成式模型的网页
 
 - https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler
 
-## Claude-SearchBot {#claude-searchbot}
+## Claude-SearchBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -48,7 +48,7 @@ Claude-SearchBot 分析网页，用来提高搜索回答的相关性和准确性
 
 - https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler
 
-## Claude-User {#claude-user}
+## Claude-User
 
 | 字段 | 值 |
 | --- | --- |
@@ -70,7 +70,7 @@ Claude-SearchBot 分析网页，用来提高搜索回答的相关性和准确性
 
 - https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler
 
-## anthropic-ai {#anthropic-ai}
+## anthropic-ai
 
 | 字段 | 值 |
 | --- | --- |
@@ -93,7 +93,7 @@ Claude-SearchBot 分析网页，用来提高搜索回答的相关性和准确性
 - https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler
 - https://github.com/ai-robots-txt/ai.robots.txt
 
-## Claude-Web {#claude-web}
+## Claude-Web
 
 | 字段 | 值 |
 | --- | --- |

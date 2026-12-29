@@ -23,6 +23,18 @@ Do not replace the rules your site already uses.
 
 If you are unsure about a particular bot, look it up in the [catalog](catalog/). Each name has its own entry, with what it does and why it is blocked, left open, or placed on the maybe list. The three lists are in [`lists/`](lists/).
 
+### Before you rely on the rules
+
+`robots.txt` is a request, and it only works when the crawler chooses to follow it. A crawler can cache an older copy of the file, send a false User-Agent, or ignore the rules. User-triggered fetches may not follow `robots.txt` at all. The limits are written out in [`notes/robots.md`](notes/robots.md).
+
+Before appending, check whether the existing `robots.txt` already names the same crawler with `Allow: /`. If it does, that `Allow` can win over a newly added `Disallow: /`. Change or remove the old `Allow` if you want the block to take effect.
+
+Two names on the confirmed list do more than training. Amazon says `Amazonbot` may train its models and also uses it to improve products and services. Meta says `Meta-ExternalAgent` trains foundation models and also indexes content directly to improve products. Blocking either name refuses the documented training use, and it can also stop that other use. Search and citation for those companies use other names, which stay on the allow list. Details are in [`notes/mixed-use.md`](notes/mixed-use.md).
+
+`__usage_ai-training` is a preference signal, and it is still an IETF personal draft. Anthropic says it recognizes the signal from 2026-10-30. Google and Microsoft have said they will support related controls in 2027. Until a crawler honors the signal, the vendor’s own training name is still the rule that matters. See [`catalog/signals.md`](catalog/signals.md).
+
+This catalog is licensed under [CC BY 4.0](LICENSE).
+
 ## 中文
 
 如果你在做内容站点，页面是写给读者看的。搜索引擎或回答引擎来抓取时，这次访问仍可能把读者带回来：一条结果、一处引用、一次点开。训练爬虫对同样的内容另有用法。它们收集文字，供模型学习。网站被抓取，常常还不止一次，而这次访问不会带回读者，也不会留下引用。
@@ -43,3 +55,15 @@ citeonly 就是针对这种情况准备的。它维护一份名单，点名那�
 不要替换网站原有的规则。
 
 如果对某个具体的 bot 有疑问，可以到 [catalog](catalog/) 里查看详情。每个名称都有单独的说明，写明它做什么，以及为何被屏蔽、放行，或放进 maybe 名单。三份名单见 [`lists/`](lists/)。
+
+### 使用前先看这些限制
+
+`robots.txt` 是一项请求，只有爬虫愿意遵守时才有效。爬虫可能继续使用缓存里的旧规则，可能伪造 User-Agent，也可能根本不理这些规则。由用户当场发起的抓取，还可能不按 `robots.txt` 执行。具体限制见 [`notes/robots.md`](notes/robots.md)。
+
+追加之前，先看现有的 `robots.txt` 有没有给同一个爬虫写过 `Allow: /`。如果有，这条 `Allow` 可能压过新加上的 `Disallow: /`。要让禁止生效，需要改掉或删掉原来的那条 `Allow`。
+
+确认禁止名单里有两个名称不只用于训练。Amazon 写明 `Amazonbot` 可能用于训练其模型，也用于改进产品和服务。Meta 写明 `Meta-ExternalAgent` 用于训练基础模型，也用于直接索引内容以改进产品。禁止这两个名称，是为了拒绝已经写明的训练用途，同时也可能挡掉这层其他用途。这两家的搜索和引用使用另外的名称，仍在放行名单里。细节见 [`notes/mixed-use.md`](notes/mixed-use.md)。
+
+`__usage_ai-training` 是一条用途声明，目前仍是 IETF 个人草案。Anthropic 表示从 2026-10-30 起识别它。Google 和 Microsoft 表示将在 2027 年支持相关控制。在某个爬虫真正遵守这条信号之前，仍以该厂商自己的训练名称是否被禁止为准。见 [`catalog/signals.md`](catalog/signals.md)。
+
+本目录按 [CC BY 4.0](LICENSE) 许可使用。

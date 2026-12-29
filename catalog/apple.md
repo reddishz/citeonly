@@ -2,7 +2,7 @@
 
 Applebot 负责搜索抓取。是否把这些内容用于训练 Apple 的基础模型，由 Applebot-Extended 控制。
 
-## Applebot {#applebot}
+## Applebot
 
 | 字段 | 值 |
 | --- | --- |
@@ -28,7 +28,7 @@ Apple 还说明：如果 robots.txt 没有提到 Applebot，但提到了 Googleb
 
 - https://support.apple.com/en-us/119829
 
-## Applebot-Extended {#applebot-extended}
+## Applebot-Extended
 
 | 字段 | 值 |
 | --- | --- |

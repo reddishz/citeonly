@@ -4,7 +4,7 @@
 
 社区来源见 [references.md](../references.md)。
 
-## DeepSeekBot {#deepseekbot}
+## DeepSeekBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -22,7 +22,7 @@
 
 社区名单把 DeepSeekBot 记为 DeepSeek 的训练相关爬虫，并有不遵守 robots.txt 的记载。本版没有找到 DeepSeek 自己的爬虫说明。
 
-## ERNIEBot {#erniebot}
+## ERNIEBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -40,7 +40,7 @@
 
 社区名单把 ERNIEBot 记为百度用于收集网页的名称。百度公开说明的搜索爬虫是 Baiduspider。本版没有找到 ERNIEBot 的厂商页面。
 
-## QwenBot {#qwenbot}
+## QwenBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -58,7 +58,7 @@
 
 社区名单把 QwenBot 记为阿里巴巴用于收集网页的名称。本版没有找到对应的厂商说明。
 
-## Hunyuan {#hunyuan}
+## Hunyuan
 
 | 字段 | 值 |
 | --- | --- |
@@ -76,7 +76,7 @@
 
 社区名单把 Hunyuan 记为腾讯的训练爬虫。本版没有找到腾讯发布的对应说明。
 
-## YiBot {#yibot}
+## YiBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -94,7 +94,7 @@
 
 社区名单把 YiBot 记为同时用于索引和模型训练的名称。用途尚未经厂商文档确认。
 
-## ChatGLM-Spider {#chatglm-spider}
+## ChatGLM-Spider
 
 | 字段 | 值 |
 | --- | --- |
@@ -112,7 +112,7 @@
 
 社区名单收录了 ChatGLM-Spider，但没有给出可核对的公开描述。
 
-## PanguBot {#pangubot}
+## PanguBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -130,7 +130,7 @@
 
 社区名单把 PanguBot 记为华为用于盘古模型训练数据的爬虫。华为公开说明的搜索爬虫是 PetalBot。本版没有找到 PanguBot 的厂商页面。
 
-## DoubaoBot {#doubaobot}
+## DoubaoBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -148,7 +148,7 @@
 
 社区名单收录了 DoubaoBot，对其是否用于训练说法不一。本版没有找到字节跳动的对应说明。
 
-## TikTokSpider {#tiktokspider}
+## TikTokSpider
 
 | 字段 | 值 |
 | --- | --- |
@@ -166,7 +166,7 @@
 
 社区名单把 TikTokSpider 记为与 Bytespider 同类的名称。头条搜索官方页面说明的是 Bytespider，没有提到 TikTokSpider。
 
-## cohere-training-data-crawler {#cohere-training-data-crawler}
+## cohere-training-data-crawler
 
 | 字段 | 值 |
 | --- | --- |
@@ -184,7 +184,7 @@
 
 名称本身指向训练数据收集，但本版没有核对到 Cohere 的爬虫说明。
 
-## Cotoyogi {#cotoyogi}
+## Cotoyogi
 
 | 字段 | 值 |
 | --- | --- |
@@ -202,7 +202,7 @@
 
 社区名单把 Cotoyogi 记为用于日语模型训练的爬虫。本版没有核对到运营方页面。
 
-## ICC-Crawler {#icc-crawler}
+## ICC-Crawler
 
 | 字段 | 值 |
 | --- | --- |
@@ -220,7 +220,7 @@
 
 社区名单把 ICC-Crawler 记为 AI 数据收集爬虫。本版没有核对到运营方页面。
 
-## ElevenlabsCrawler {#elevenlabscrawler}
+## ElevenlabsCrawler
 
 | 字段 | 值 |
 | --- | --- |
@@ -238,7 +238,7 @@
 
 社区名单把 ElevenlabsCrawler 记为可能用于训练生成式模型的爬虫。本版没有核对到厂商页面。
 
-## ImagesiftBot {#imagesiftbot}
+## ImagesiftBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -256,7 +256,7 @@
 
 社区名单把 ImagesiftBot 记为抓取公开图片的爬虫。它是否把内容用于训练，尚未经本版核对确认。
 
-## Factset_spyderbot {#factset-spyderbot}
+## Factset_spyderbot
 
 | 字段 | 值 |
 | --- | --- |
@@ -274,7 +274,7 @@
 
 社区名单收录了 Factset_spyderbot。本版没有核对到厂商说明。
 
-## ISSCyberRiskCrawler {#isscyberriskcrawler}
+## ISSCyberRiskCrawler
 
 | 字段 | 值 |
 | --- | --- |
@@ -292,7 +292,7 @@
 
 社区名单把它记为训练风控类模型的爬虫，并记载其不遵守 robots.txt。这与生成式模型训练不是同一件事，是否禁止可以按个人对“训练”范围的理解决定。
 
-## Timpibot {#timpibot}
+## Timpibot
 
 | 字段 | 值 |
 | --- | --- |
@@ -310,7 +310,7 @@
 
 社区名单把 Timpibot 记为向模型训练提供数据的爬虫。本版没有核对到厂商说明。
 
-## VelenPublicWebCrawler {#velenpublicwebcrawler}
+## VelenPublicWebCrawler
 
 | 字段 | 值 |
 | --- | --- |
@@ -328,7 +328,7 @@
 
 社区名单收录了 VelenPublicWebCrawler。本版没有核对到厂商说明。
 
-## Brightbot {#brightbot}
+## Brightbot
 
 | 字段 | 值 |
 | --- | --- |
@@ -346,7 +346,7 @@
 
 社区名单把 Brightbot 记为训练数据采集相关的名称，并有更换标识的报告。User-Agent 可以伪造，单靠这个名字不足以确认来访者。
 
-## Webzio-Extended {#webzio-extended}
+## Webzio-Extended
 
 | 字段 | 值 |
 | --- | --- |
@@ -364,7 +364,7 @@
 
 社区名单把 Webzio-Extended 记为数据出售相关名称，用途中包含训练。本版没有核对到厂商说明。
 
-## omgili {#omgili}
+## omgili
 
 | 字段 | 值 |
 | --- | --- |
@@ -382,7 +382,7 @@
 
 社区名单把 omgili 记为收集论坛、新闻等内容并作为数据提供的爬虫，下游用途可能包括训练。本版没有核对到厂商说明。
 
-## Kangaroo Bot {#kangaroo-bot}
+## Kangaroo Bot
 
 | 字段 | 值 |
 | --- | --- |
@@ -400,7 +400,7 @@
 
 社区名单收录了 Kangaroo Bot。robots.txt 中的名称含空格，书写时需保持原样。本版没有核对到厂商说明。
 
-## xAI-Grok {#xai-grok}
+## xAI-Grok
 
 | 字段 | 值 |
 | --- | --- |
@@ -418,7 +418,7 @@
 
 社区名单收录了 xAI-Grok。本版没有找到 xAI 发布的爬虫说明。
 
-## GrokBot {#grokbot}
+## GrokBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -436,7 +436,7 @@
 
 社区名单对 GrokBot 的用途记载并不一致，有的写成搜索，有的写成训练相关。在找到厂商说明之前，保持可疑。
 
-## LAIONDownloader {#laiondownloader}
+## LAIONDownloader
 
 | 字段 | 值 |
 | --- | --- |
@@ -454,7 +454,7 @@
 
 社区名单把 LAIONDownloader 记为下载图像、构建训练数据集的工具，并记载其不遵守 robots.txt。本版没有核对到运营方说明。
 
-## img2dataset {#img2dataset}
+## img2dataset
 
 | 字段 | 值 |
 | --- | --- |
@@ -472,7 +472,7 @@
 
 img2dataset 是可被不同使用者运行的工具名称，不一定对应单一运营方。是否禁止，取决于是否要拒绝这类数据集下载。
 
-## FriendlyCrawler {#friendlycrawler}
+## FriendlyCrawler
 
 | 字段 | 值 |
 | --- | --- |
@@ -490,7 +490,7 @@ img2dataset 是可被不同使用者运行的工具名称，不一定对应单�
 
 社区名单收录了 FriendlyCrawler，运营方不明。
 
-## Linguee Bot {#linguee-bot}
+## Linguee Bot
 
 | 字段 | 值 |
 | --- | --- |
@@ -508,7 +508,7 @@ img2dataset 是可被不同使用者运行的工具名称，不一定对应单�
 
 社区名单把 Linguee Bot 记为收集翻译模型数据的爬虫。本版没有核对到厂商说明。
 
-## YouBot {#youbot}
+## YouBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -526,7 +526,7 @@ img2dataset 是可被不同使用者运行的工具名称，不一定对应单�
 
 社区名单把 YouBot 记为搜索相关爬虫。它是否同时把内容用于训练，本版没有找到可以确认的厂商说明。按可引用的目标，在用途未拆开之前不把它写入确认禁止。
 
-## Diffbot {#diffbot}
+## Diffbot
 
 | 字段 | 值 |
 | --- | --- |
@@ -544,7 +544,7 @@ img2dataset 是可被不同使用者运行的工具名称，不一定对应单�
 
 社区名单把 Diffbot 记为数据提供方。其数据是否进入模型训练，需要厂商说明才能定论。
 
-## NagetBot {#nagetbot}
+## NagetBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -562,7 +562,7 @@ img2dataset 是可被不同使用者运行的工具名称，不一定对应单�
 
 社区名单收录了 NagetBot。本版没有找到可核对的厂商说明，因此只登记名称，不把它写入确认禁止。
 
-## aiHitBot {#aihitbot}
+## aiHitBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -580,7 +580,7 @@ img2dataset 是可被不同使用者运行的工具名称，不一定对应单�
 
 社区名单收录了 aiHitBot。本版没有找到可核对的厂商说明。
 
-## Panscient {#panscient}
+## Panscient
 
 | 字段 | 值 |
 | --- | --- |
@@ -598,7 +598,7 @@ img2dataset 是可被不同使用者运行的工具名称，不一定对应单�
 
 社区名单收录了 Panscient。本版没有找到可核对的厂商说明。
 
-## Sidetrade indexer bot {#sidetrade-indexer-bot}
+## Sidetrade indexer bot
 
 | 字段 | 值 |
 | --- | --- |
@@ -616,7 +616,7 @@ img2dataset 是可被不同使用者运行的工具名称，不一定对应单�
 
 社区名单收录了 Sidetrade indexer bot。名称中有空格，写入 robots.txt 时需保持原样。本版没有找到可核对的厂商说明。
 
-## imageSpider {#imagespider}
+## imageSpider
 
 | 字段 | 值 |
 | --- | --- |
@@ -634,7 +634,7 @@ img2dataset 是可被不同使用者运行的工具名称，不一定对应单�
 
 社区名单收录了 imageSpider，运营方不明。本版没有找到可核对的说明。
 
-## CragCrawler {#cragcrawler}
+## CragCrawler
 
 | 字段 | 值 |
 | --- | --- |

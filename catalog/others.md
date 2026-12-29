@@ -4,7 +4,7 @@
 
 ## Perplexity
 
-### PerplexityBot {#perplexitybot}
+### PerplexityBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -26,7 +26,7 @@ Perplexity 说明，PerplexityBot 用于在搜索结果中展示并链接网站�
 
 - https://docs.perplexity.ai/docs/resources/perplexity-crawlers
 
-### Perplexity-User {#perplexity-user}
+### Perplexity-User
 
 | 字段 | 值 |
 | --- | --- |
@@ -50,7 +50,7 @@ Perplexity 说明，PerplexityBot 用于在搜索结果中展示并链接网站�
 
 ## Mistral AI
 
-### MistralAI-Training {#mistralai-training}
+### MistralAI-Training
 
 | 字段 | 值 |
 | --- | --- |
@@ -72,7 +72,7 @@ Mistral 说明，MistralAI-Training 抓取网页，用于构建训练其生成�
 
 - https://docs.mistral.ai/robots
 
-### MistralAI-Index {#mistralai-index}
+### MistralAI-Index
 
 | 字段 | 值 |
 | --- | --- |
@@ -94,7 +94,7 @@ MistralAI-Index 只为索引而自动抓取网页，供 Vibe 中的搜索回答�
 
 - https://docs.mistral.ai/robots
 
-### MistralAI-User {#mistralai-user}
+### MistralAI-User
 
 | 字段 | 值 |
 | --- | --- |
@@ -118,7 +118,7 @@ MistralAI-Index 只为索引而自动抓取网页，供 Vibe 中的搜索回答�
 
 ## Moonshot AI
 
-### KimiBot {#kimibot}
+### KimiBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -140,7 +140,7 @@ Kimi 说明，KimiBot 抓取可能用于训练其基础模型的内容。禁止�
 
 - https://www.kimi.ai/policies/kimi-crawlers
 
-### Kimi-SearchBot {#kimi-searchbot}
+### Kimi-SearchBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -162,7 +162,7 @@ Kimi-SearchBot 分析页面并建立搜索索引。Kimi 说明，禁止它会使
 
 - https://www.kimi.ai/policies/kimi-crawlers
 
-### Kimi-User {#kimi-user}
+### Kimi-User
 
 | 字段 | 值 |
 | --- | --- |
@@ -184,7 +184,7 @@ Kimi-SearchBot 分析页面并建立搜索索引。Kimi 说明，禁止它会使
 
 - https://www.kimi.ai/policies/kimi-crawlers
 
-### MoonshotBot {#moonshotbot}
+### MoonshotBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -209,7 +209,7 @@ Kimi-SearchBot 分析页面并建立搜索索引。Kimi 说明，禁止它会使
 
 ## Common Crawl
 
-### CCBot {#ccbot}
+### CCBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -233,7 +233,7 @@ Common Crawl 说明，CCBot 为其开放的网页数据集抓取内容，这些�
 
 ## Allen Institute for AI
 
-### AI2Bot {#ai2bot}
+### AI2Bot
 
 | 字段 | 值 |
 | --- | --- |
@@ -255,7 +255,7 @@ Ai2 说明，AI2Bot 查找网页内容，这些内容用于训练开放语言模
 
 - https://allenai.org/crawler
 
-### Ai2Bot-Dolma {#ai2bot-dolma}
+### Ai2Bot-Dolma
 
 | 字段 | 值 |
 | --- | --- |
@@ -280,7 +280,7 @@ Ai2 说明，AI2Bot 查找网页内容，这些内容用于训练开放语言模
 
 ## DuckDuckGo
 
-### DuckAssistBot {#duckassistbot}
+### DuckAssistBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -302,7 +302,7 @@ DuckDuckGo 说明，DuckAssistBot 为 AI 辅助回答实时抓取页面，回答
 
 - https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot
 
-### DuckDuckBot {#duckduckbot}
+### DuckDuckBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -326,7 +326,7 @@ DuckDuckGo 说明，DuckDuckBot 用于改进其搜索结果，并遵守 robots.t
 
 ## ByteDance
 
-### Bytespider {#bytespider}
+### Bytespider
 
 | 字段 | 值 |
 | --- | --- |
@@ -351,7 +351,7 @@ DuckDuckGo 说明，DuckDuckBot 用于改进其搜索结果，并遵守 robots.t
 
 ## 百度
 
-### Baiduspider {#baiduspider}
+### Baiduspider
 
 | 字段 | 值 |
 | --- | --- |
@@ -376,7 +376,7 @@ DuckDuckGo 说明，DuckDuckBot 用于改进其搜索结果，并遵守 robots.t
 
 ## 华为
 
-### PetalBot {#petalbot}
+### PetalBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -400,7 +400,7 @@ DuckDuckGo 说明，DuckDuckBot 用于改进其搜索结果，并遵守 robots.t
 
 ## Yandex
 
-### YandexBot {#yandexbot}
+### YandexBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -422,7 +422,7 @@ Yandex 把 YandexBot 列为主索引爬虫。搜索结果中的 AI 回答另由 
 
 - https://yandex.com/support/webmaster/en/robot-workings/check-yandex-robots
 
-### YandexAdditionalBot {#yandexadditionalbot}
+### YandexAdditionalBot
 
 | 字段 | 值 |
 | --- | --- |
@@ -445,7 +445,7 @@ Yandex 说明，Search with Alice 根据已经收录的页面生成带有来源�
 - https://yandex.ru/support/webmaster/en/alice
 - https://yandex.com/support/webmaster/en/robot-workings/check-yandex-robots
 
-### YandexAdditional {#yandexadditional}
+### YandexAdditional
 
 | 字段 | 值 |
 | --- | --- |

@@ -33,7 +33,7 @@
 - [ICC-Crawler](../catalog/unconfirmed.md#icc-crawler)
 - [ElevenlabsCrawler](../catalog/unconfirmed.md#elevenlabscrawler)
 - [ImagesiftBot](../catalog/unconfirmed.md#imagesiftbot)
-- [Factset_spyderbot](../catalog/unconfirmed.md#factset-spyderbot)
+- [Factset_spyderbot](../catalog/unconfirmed.md#factset_spyderbot)
 - [ISSCyberRiskCrawler](../catalog/unconfirmed.md#isscyberriskcrawler)
 - [Timpibot](../catalog/unconfirmed.md#timpibot)
 - [VelenPublicWebCrawler](../catalog/unconfirmed.md#velenpublicwebcrawler)

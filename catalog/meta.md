@@ -2,7 +2,7 @@
 
 Meta 当前文档列出五个名称。训练相关的是 Meta-ExternalAgent。链接预览使用 facebookexternalhit。
 
-## Meta-ExternalAgent {#meta-externalagent}
+## Meta-ExternalAgent
 
 | 字段 | 值 |
 | --- | --- |
@@ -24,7 +24,7 @@ Meta 说明，Meta-ExternalAgent 用于训练基础模型，或直接索引内�
 
 - https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers
 
-## Meta-WebIndexer {#meta-webindexer}
+## Meta-WebIndexer
 
 | 字段 | 值 |
 | --- | --- |
@@ -46,7 +46,7 @@ Meta 说明，Meta-WebIndexer 用于提高 AI 搜索结果的质量。允许它�
 
 - https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers
 
-## Meta-ExternalFetcher {#meta-externalfetcher}
+## Meta-ExternalFetcher
 
 | 字段 | 值 |
 | --- | --- |
@@ -68,7 +68,7 @@ Meta-ExternalFetcher 在用户请求时抓取单个链接，并支持评估和�
 
 - https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers
 
-## Meta-ExternalAds {#meta-externalads}
+## Meta-ExternalAds
 
 | 字段 | 值 |
 | --- | --- |
@@ -90,7 +90,7 @@ Meta 说明，Meta-ExternalAds 用于改进广告和其他业务相关产品。�
 
 - https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers
 
-## facebookexternalhit {#facebookexternalhit}
+## facebookexternalhit
 
 | 字段 | 值 |
 | --- | --- |
@@ -112,7 +112,7 @@ facebookexternalhit 在链接被分享到 Facebook、Instagram 或 Messenger 等
 
 - https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers
 
-## FacebookBot {#facebookbot}
+## FacebookBot
 
 | 字段 | 值 |
 | --- | --- |

@@ -2,7 +2,7 @@
 
 这里收录不属于单一爬虫、但会决定内容能否用于训练的名称。
 
-## __usage_ai-training {#usage-ai-training}
+## __usage_ai-training
 
 | 字段 | 值 |
 | --- | --- |
