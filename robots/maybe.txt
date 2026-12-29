@@ -1,0 +1,141 @@
+# citeonly: optional blocks
+# Append only the groups you choose to disallow.
+# Checked 2026-12-29. See lists/maybe.md.
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: GoogleOther
+Disallow: /
+
+User-agent: GoogleOther-Image
+Disallow: /
+
+User-agent: GoogleOther-Video
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Ai2Bot-Dolma
+Disallow: /
+
+User-agent: MoonshotBot
+Disallow: /
+
+User-agent: DeepSeekBot
+Disallow: /
+
+User-agent: ERNIEBot
+Disallow: /
+
+User-agent: QwenBot
+Disallow: /
+
+User-agent: Hunyuan
+Disallow: /
+
+User-agent: YiBot
+Disallow: /
+
+User-agent: ChatGLM-Spider
+Disallow: /
+
+User-agent: PanguBot
+Disallow: /
+
+User-agent: DoubaoBot
+Disallow: /
+
+User-agent: TikTokSpider
+Disallow: /
+
+User-agent: cohere-training-data-crawler
+Disallow: /
+
+User-agent: Cotoyogi
+Disallow: /
+
+User-agent: ICC-Crawler
+Disallow: /
+
+User-agent: ElevenlabsCrawler
+Disallow: /
+
+User-agent: ImagesiftBot
+Disallow: /
+
+User-agent: Factset_spyderbot
+Disallow: /
+
+User-agent: ISSCyberRiskCrawler
+Disallow: /
+
+User-agent: Timpibot
+Disallow: /
+
+User-agent: VelenPublicWebCrawler
+Disallow: /
+
+User-agent: Brightbot
+Disallow: /
+
+User-agent: Webzio-Extended
+Disallow: /
+
+User-agent: omgili
+Disallow: /
+
+User-agent: Kangaroo Bot
+Disallow: /
+
+User-agent: xAI-Grok
+Disallow: /
+
+User-agent: GrokBot
+Disallow: /
+
+User-agent: LAIONDownloader
+Disallow: /
+
+User-agent: img2dataset
+Disallow: /
+
+User-agent: FriendlyCrawler
+Disallow: /
+
+User-agent: Linguee Bot
+Disallow: /
+
+User-agent: YouBot
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: NagetBot
+Disallow: /
+
+User-agent: aiHitBot
+Disallow: /
+
+User-agent: Panscient
+Disallow: /
+
+User-agent: Sidetrade indexer bot
+Disallow: /
+
+User-agent: imageSpider
+Disallow: /
+
+User-agent: CragCrawler
+Disallow: /
