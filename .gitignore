@@ -1,0 +1,18 @@
+# Engineering notes stay in the personal SVN copy.
+# They are not part of the public GitHub repository.
+AGENTS.md
+CLAUDE.md
+.cursor/
+.agents/
+.codex/
+.trae/
+.marscode/
+.lingma/
+
+# Local editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
