@@ -31,9 +31,9 @@ Before appending, check whether the existing `robots.txt` already names the same
 
 Two names on the confirmed list do more than training. Amazon says `Amazonbot` may train its models and also uses it to improve products and services. Meta says `Meta-ExternalAgent` trains foundation models and also indexes content directly to improve products. Blocking either name refuses the documented training use, and it can also stop that other use. Search and citation for those companies use other names, which stay on the allow list. Details are in [`notes/mixed-use.md`](notes/mixed-use.md).
 
-`__usage_ai-training` is a preference signal, and it is still an IETF personal draft. Anthropic says it recognizes the signal from 2026-10-30. Google and Microsoft have said they will support related controls in 2027. Until a crawler honors the signal, the vendor’s own training name is still the rule that matters. See [`catalog/signals.md`](catalog/signals.md).
+`__usage_ai-training` is a preference signal, and it is still an IETF personal draft. Anthropic says it recognizes the signal from 2026-10-30. Google and Microsoft have said they will support related controls in 2027. The confirmed list does not cover every vendor the same way. Google currently uses `Google-Extended` for training and for citation in the Gemini app; that name is on the maybe list, because blocking it also drops that citation. Bing has no separate training crawler. Microsoft says it will honor the training preference from 2027-02-01. Until then, appending only the confirmed rules does not cover Bing training. See [`catalog/signals.md`](catalog/signals.md).
 
-This catalog is licensed under [CC BY 4.0](LICENSE).
+This repository is licensed under [CC BY 4.0](LICENSE).
 
 ## 中文
 
@@ -64,6 +64,6 @@ citeonly 就是针对这种情况准备的。它维护一份名单，点名那�
 
 确认禁止名单里有两个名称不只用于训练。Amazon 写明 `Amazonbot` 可能用于训练其模型，也用于改进产品和服务。Meta 写明 `Meta-ExternalAgent` 用于训练基础模型，也用于直接索引内容以改进产品。禁止这两个名称，是为了拒绝已经写明的训练用途，同时也可能挡掉这层其他用途。这两家的搜索和引用使用另外的名称，仍在放行名单里。细节见 [`notes/mixed-use.md`](notes/mixed-use.md)。
 
-`__usage_ai-training` 是一条用途声明，目前仍是 IETF 个人草案。Anthropic 表示从 2026-10-30 起识别它。Google 和 Microsoft 表示将在 2027 年支持相关控制。在某个爬虫真正遵守这条信号之前，仍以该厂商自己的训练名称是否被禁止为准。见 [`catalog/signals.md`](catalog/signals.md)。
+`__usage_ai-training` 是一条用途声明，目前仍是 IETF 个人草案。Anthropic 表示从 2026-10-30 起识别它。Google 和 Microsoft 表示将在 2027 年支持相关控制。确认禁止名单并没有用同一种方式覆盖每一家。Google 目前用 `Google-Extended` 控制训练和 Gemini 应用内的引用；这个名称在 maybe 名单里，因为禁止它也会失去这类引用。Bing 没有单独的训练爬虫。Microsoft 表示从 2027-02-01 起执行这项训练偏好。在那之前，只追加确认禁止规则，覆盖不了 Bing 的训练用途。见 [`catalog/signals.md`](catalog/signals.md)。
 
-本目录按 [CC BY 4.0](LICENSE) 许可使用。
+本仓库按 [CC BY 4.0](LICENSE) 许可使用。

@@ -398,7 +398,7 @@
 
 ### 释义
 
-社区名单收录了 Kangaroo Bot。robots.txt 中的名称含空格，书写时需保持原样。本版没有核对到厂商说明。
+社区名单收录了 Kangaroo Bot，名称里有空格。User-Agent 请求头里可以有空格，robots.txt 里的名称不行。按 RFC 9309，product token 只能含字母、下划线和连字符；解析器可能在空格处截断，把这一组读成 `Kangaroo`。社区名单仍按带空格的写法记录，所以 `robots/maybe.txt` 保留了原样。这一行是否真能禁止 Kangaroo Bot，本版没有核对到厂商说明。
 
 ## xAI-Grok
 
@@ -614,7 +614,7 @@ img2dataset 是可被不同使用者运行的工具名称，不一定对应单�
 
 ### 释义
 
-社区名单收录了 Sidetrade indexer bot。名称中有空格，写入 robots.txt 时需保持原样。本版没有找到可核对的厂商说明。
+社区名单收录了 Sidetrade indexer bot，名称里有空格。User-Agent 请求头里可以有空格，robots.txt 里的名称不行。按 RFC 9309，product token 只能含字母、下划线和连字符；解析器可能在空格处截断，把这一组读成 `Sidetrade`。社区名单仍按带空格的写法记录，所以 `robots/maybe.txt` 保留了原样。这一行是否真能禁止 Sidetrade indexer bot，本版没有找到可核对的厂商说明。
 
 ## imageSpider
 
